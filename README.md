@@ -1,6 +1,8 @@
 ## Hi there, I'm Mubashira 👋
 
-Software developer working on **Horilla CRM**, an open-source CRM built with Django.
+Software developer on **[Horilla CRM](https://github.com/horilla-opensource)**, an open-source CRM built with Django.
+I like making software fail gracefully: clear errors instead of server errors, and tests that catch regressions before release.
+
 
 ### 🔭 What I'm up to
 - 🧩 Building and maintaining features for Horilla CRM 
